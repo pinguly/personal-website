@@ -1,0 +1,32 @@
+---
+layout: layout.njk
+title: Contact
+description: Contact Nicolas Faross at Chalmers University of Technology in Gothenburg, Sweden.
+permalink: /contact/index.html
+---
+<div class="container site-container page-content">
+  <header class="page-heading"><h1>Contact</h1></header>
+  <div class="row g-4 g-lg-5 contact-grid">
+    <div class="col-lg-7">
+      <section class="contact-section"><h2>Email</h2><div class="email-line"><a class="email-address" href="mailto:{{ site.email }}">{{ site.email }}</a><button class="copy-button" type="button" data-copy-email="{{ site.email }}" title="Copy email address" hidden><span aria-live="polite" aria-atomic="true">Copy</span></button></div></section>
+      <section class="contact-section">
+        <h2>Profiles</h2>
+        {% include 'profile-links.njk' %}
+        <ul class="institution-links">
+          <li><a href="{{ site.profile }}">Chalmers profile</a></li>
+          <li><a href="https://www.gu.se/en/about/find-staff/nicolasfaross">University of Gothenburg profile</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="col-lg-5">
+      <section class="contact-section">
+        <h2>Office</h2>
+        <p>Data Science and AI<br>Department of Computer Science and Engineering</p>
+        <address>Chalmers University of Technology<br>Rännvägen 6 B<br>412 58 Göteborg, Sweden<br>Room 5115</address>
+      </section>
+      <div class="institution-logos">
+        <a href="https://www.chalmers.se/en/"><img src="{{ '/assets/images/chalmers-logo.svg' | url }}" alt="Chalmers University of Technology" width="162" height="37"></a>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-style="modern-slate" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
+    <meta name="description" content="{{ description or site.description }}">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta property="og:title" content="{% if title %}{{ title }} · {% endif %}{{ site.name }}">
+    <meta property="og:description" content="{{ description or site.description }}">
+    <meta property="og:type" content="website">
+    <script src="{{ '/assets/js/theme.js' | url }}"></script>
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | url }}">
+    <link rel="stylesheet" href="{{ '/assets/vendor/bootstrap.min.css' | url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | url }}">
+    <script src="{{ '/assets/vendor/bootstrap.bundle.min.js' | url }}" defer></script>
+    <script src="{{ '/assets/js/site.js' | url }}" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg container site-container" aria-label="Main navigation">
+        <a class="navbar-brand brand" href="{{ '/' | url }}" aria-label="Nicolas Faross, home">
+          <span>Nicolas Faross</span>
+        </a>
+        <div class="navigation-controls order-lg-last">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-navigation" aria-controls="site-navigation" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <button class="theme-toggle" type="button" data-theme-toggle hidden aria-label="Switch to dark mode" title="Switch to dark mode">
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5a8.5 8.5 0 1 0 9.7 9.7Z"/></svg>
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="site-navigation">
+          <ul class="navbar-nav ms-auto">
+            {% for item in site.navigation %}
+            <li class="nav-item"><a class="nav-link{% if page.url == item.url %} active{% endif %}" href="{{ item.url | url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">{{ content | safe }}</main>
+    <footer class="site-footer">
+      <div class="container site-container">
+        <span>© {{ currentYear }} Nicolas Faross</span>
+        <a href="{{ '/privacy/' | url }}">Privacy policy</a>
+      </div>
+    </footer>
+    <noscript><style>.navbar-toggler { display: none; } .navbar-collapse.collapse { display: block; }</style></noscript>
+  </body>
+</html>

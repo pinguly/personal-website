@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Logic1",
+    "category": "Symbolic computation",
+    "language": "Python",
+    "role": "Joint work with Lorenz Leutgeb, Thomas Sturm",
+    "description": "A framework for interpreted first-order logic in Python, with tools for formula simplification, normal forms and quantifier elimination. Usage examples and details of the available functionality can be found in the documentation.",
+    "url": "https://github.com/logic1-eu/logic1",
+    "docs": "https://docs.logic1.eu/",
+    "docsLabel": "Documentation",
+    "image": "/assets/images/software/logic1-logo.png",
+    "imageAlt": "Logic1 logo",
+    "imageKind": "wordmark"
+  },
+  {
+    "name": "Partitions in OSCAR",
+    "category": "Combinatorics",
+    "language": "Julia",
+    "role": "Joint work with Sebastian Volz",
+    "description": "Algorithms and data structures for set partitions and their category operations, implemented in the OSCAR computer algebra system as part of our joint research. The related paper describes the mathematical background and the implementation in detail.",
+    "url": "https://github.com/oscar-system/Oscar.jl",
+    "docs": "https://doi.org/10.1145/3747199.3747543",
+    "docsLabel": "Related paper",
+    "image": "/assets/images/software/oscar-logo.svg",
+    "imageAlt": "OSCAR computer algebra system logo"
+  },
+  {
+    "name": "Pacwoman",
+    "category": "Mathematical outreach",
+    "language": "Haskell",
+    "role": "Joint work with Yvonne Neuy",
+    "description": "A Pac-Man-style game on translation surfaces, where crossing an edge takes the player to its paired edge. Developed with Yvonne Neuy for the Women & Mathematics exhibition at Saarland University in 2023. The controls and further information can be found on the project's GitHub page.",
+    "url": "https://github.com/pinguly/pacwoman",
+    "docs": "https://pinguly.github.io/pacwoman/",
+    "docsLabel": "Play online",
+    "sprite": true
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "teaching",
+    "title": "Teaching",
+    "items": [
+      {
+        "title": "Lectures and courses",
+        "description": "A list of lectures taught, with lecture notes where available."
+      },
+      {
+        "title": "Student workshop",
+        "description": "Slides from a workshop for students."
+      }
+    ]
+  },
+  {
+    "id": "talks-posters",
+    "title": "Talks and posters",
+    "items": [
+      {
+        "title": "Seminar talk 1",
+        "description": "Seminar details and presentation slides."
+      },
+      {
+        "title": "Seminar talk 2",
+        "description": "Seminar details and presentation slides."
+      },
+      {
+        "title": "Conference talk",
+        "description": "Conference details and presentation slides."
+      },
+      {
+        "title": "Conference poster",
+        "description": "Conference details and poster."
+      },
+      {
+        "title": "PhD defence",
+        "description": "Slides from my doctoral defence."
+      },
+      {
+        "title": "Workshop talk",
+        "description": "Workshop details and talk abstract."
+      }
+    ]
+  },
+  {
+    "id": "theses",
+    "title": "Theses",
+    "items": [
+      {
+        "title": "Compact Quantum Groups Based on Combinatorial Structures",
+        "description": "PhD thesis, Saarland University, 2025.",
+        "links": [
+          {
+            "label": "Thesis repository",
+            "url": "https://publikationen.sulb.uni-saarland.de/handle/20.500.11880/40196"
+          }
+        ]
+      },
+      {
+        "title": "Earlier theses",
+        "description": "Selected earlier theses and repository links."
+      }
+    ]
+  }
+]

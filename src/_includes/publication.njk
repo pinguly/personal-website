@@ -1,0 +1,7 @@
+<li class="publication" id="{{ publication.id }}"{% if publication.number %} value="{{ publication.number }}"{% endif %}>
+  <article>
+  <h3><a href="{{ publication.url }}">{{ publication.title }}</a></h3>
+  <p class="publication-authors">{{ publication.authors }}</p>
+  <p class="publication-meta"><a class="badge publication-type publication-type--{{ publication.type | lower }}" href="{{ publication.url }}" aria-label="{{ publication.type }}: {{ publication.title }}">{{ publication.type }}</a><span class="publication-venue">{{ publication.venue }} ({{ publication.year }}).</span></p>
+  </article>
+</li>

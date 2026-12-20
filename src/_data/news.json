@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-04",
+    "text": "[Logic1 0.4.0](https://github.com/logic1-eu/logic1/releases/tag/v0.4.0) is available, adding Gröbner simplification for real closed fields and improved Boolean normal forms."
+  },
+  {
+    "date": "2026-11-23",
+    "text": "I presented our recent work on classical shadows and entangled measurements at the [DSAI seminar](https://dsai-seminar.github.io/)."
+  },
+  {
+    "date": "2026-09-30",
+    "text": "Our new preprint is available on arXiv: [Classical Shadows with Selective GHZ Measurements](https://arxiv.org/abs/2609.40095)."
+  },
+  {
+    "date": "2026-08-09",
+    "text": "My joint paper with Thomas Sturm appeared in the CASC 2026 proceedings: [Pseudo-Complex Quantifier Elimination](https://doi.org/10.1007/978-3-032-34586-8_6)."
+  }
+]

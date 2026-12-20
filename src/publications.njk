@@ -1,0 +1,22 @@
+---
+layout: layout.njk
+title: Publications
+description: Research papers and preprints by Nicolas Faross in quantum information, quantum symmetries, symbolic computation and computer science.
+permalink: /publications/index.html
+---
+<div class="container site-container page-content">
+  <header class="page-heading">
+    <h1>Publications</h1>
+    <p>My research focuses on quantum information, quantum symmetries and symbolic computation. This page lists my publications on these topics, together with preprints and my doctoral thesis.</p>
+    <p>The entries are arranged by year, with the most recent work first. Each title links to a preprint, publisher page or institutional repository. My publications also appear under the name Nicolas Faroß.</p>
+    <ul class="profile-links"><li><a class="icon-link" href="{{ site.scholar }}">{% include 'icons/google-scholar.svg' %}<span>Google Scholar</span></a></li><li><a class="icon-link" href="{{ site.orcid }}">{% include 'icons/orcid.svg' %}<span>ORCID</span></a></li></ul>
+  </header>
+  {% set numberedPublications = publications | numbered %}
+  {% for year in numberedPublications | years %}
+  {% set yearPublications = numberedPublications | inYear(year) %}
+  <section class="publication-year" aria-labelledby="year-{{ year }}">
+    <h2 id="year-{{ year }}">{{ year }}</h2>
+    <ol class="publication-list" reversed start="{{ yearPublications[0].number }}">{% for publication in yearPublications %}{% include 'publication.njk' %}{% endfor %}</ol>
+  </section>
+  {% endfor %}
+</div>

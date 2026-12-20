@@ -1,0 +1,38 @@
+{
+  "name": "Nicolas Faross",
+  "portrait": "/assets/images/portrait.webp",
+  "email": "faross@chalmers.se",
+  "role": "Postdoctoral researcher",
+  "division": "Data Science and AI",
+  "department": "Department of Computer Science and Engineering",
+  "institution": "Chalmers University of Technology",
+  "location": "Gothenburg, Sweden",
+  "orcid": "https://orcid.org/0009-0001-4419-2337",
+  "github": "https://github.com/pinguly",
+  "profile": "https://www.chalmers.se/en/persons/faross/",
+  "description": "Nicolas Faross is a postdoctoral researcher at Chalmers University of Technology, working in quantum information, quantum symmetries and symbolic computation.",
+  "navigation": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "Publications",
+      "url": "/publications/"
+    },
+    {
+      "label": "Software",
+      "url": "/software/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
+    },
+    {
+      "label": "Privacy policy",
+      "url": "/privacy/"
+    }
+  ],
+  "linkedin": "https://www.linkedin.com/in/nicolas-faross-2b9512403/",
+  "scholar": "https://scholar.google.com/citations?user=HHHiAjgAAAAJ&hl=de"
+}

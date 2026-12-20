@@ -1,0 +1,34 @@
+---
+layout: layout.njk
+title: Materials
+description: Lecture notes, presentation slides, posters and theses by Nicolas Faross.
+---
+<div class="container site-container page-content">
+  <header class="page-heading">
+    <h1>Materials</h1>
+    <p>Lecture notes, presentation slides, posters and theses. This collection is being prepared; entries marked “To be added” are placeholders for upcoming materials.</p>
+    <nav class="materials-navigation" aria-label="Materials sections">
+      {% for section in materials %}<a href="#{{ section.id }}">{{ section.title }}</a>{% endfor %}
+    </nav>
+  </header>
+  {% for section in materials %}
+  <section class="content-section" aria-labelledby="{{ section.id }}">
+    <h2 id="{{ section.id }}">{{ section.title }}</h2>
+    <ul class="materials-list">
+      {% for item in section.items %}
+      <li>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+        {% if item.links and item.links.length %}
+        <ul class="material-links">
+          {% for link in item.links %}<li><a href="{{ link.url | url }}">{{ link.label }}</a></li>{% endfor %}
+        </ul>
+        {% else %}
+        <span class="material-status">To be added</span>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>

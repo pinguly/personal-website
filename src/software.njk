@@ -1,0 +1,35 @@
+---
+layout: layout.njk
+title: Software
+description: Software projects and open-source contributions by Nicolas Faross, including Logic1, partitions in OSCAR and Pacwoman.
+permalink: /software/index.html
+---
+<div class="container site-container page-content">
+  <header class="page-heading">
+    <h1>Software</h1>
+    <p>I am interested in mathematical software both as a research tool and as a way to make mathematics accessible.</p>
+    <p>Below is a selection of projects developed with collaborators, ranging from tools for symbolic computation and combinatorics to a mathematics-themed game. Each entry provides links to the source code and to relevant documentation, the paper or a playable version.</p>
+    <a class="icon-link" href="{{ site.github }}">{% include 'icons/github.svg' %}<span>GitHub: pinguly</span></a>
+  </header>
+  <div class="software-list">
+    {% for project in software %}
+    <article class="software-project">
+      <div class="project-visual{% if project.imageKind %} project-visual--{{ project.imageKind }}{% endif %}">
+        {% if project.sprite %}
+        <span class="project-sprite" role="img" aria-label="Pacwoman game character"></span>
+        {% elif project.image %}
+        <img src="{{ project.image | url }}" alt="{{ project.imageAlt }}" width="160" height="112" loading="lazy" decoding="async">
+        {% else %}
+        <span class="project-image-placeholder">{{ project.name }}<small>Image placeholder</small></span>
+        {% endif %}
+      </div>
+      <div class="project-copy">
+      <h2>{{ project.name }}</h2>
+      <p class="project-meta">{{ project.language }} · {{ project.category }} · {{ project.role }}</p>
+      <p class="project-description">{{ project.description }}</p>
+      <ul class="project-links"><li><a class="icon-link" href="{{ project.url }}">{% include 'icons/github.svg' %}<span>Source code</span></a></li><li><a href="{{ project.docs }}">{{ project.docsLabel }}</a></li></ul>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</div>
